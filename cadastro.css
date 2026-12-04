@@ -124,6 +124,19 @@
     color: #ffffff;
     text-decoration: underline;
 }
+/* IMAGEM FINAL */
+.rodape {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    height:80%;
+}
+
+.rodape img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
 /* TABLETS E CELULARES */
 @media (max-width: 768px) {
     .pagina-cadastro {

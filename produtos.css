@@ -1,0 +1,286 @@
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+ 
+body {
+
+    font-family: Arial, sans-serif;
+
+    background-color: #eee9ff;
+
+    color: #251344;
+
+}
+ 
+header {
+
+    background-color: #35106c;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px;
+
+}
+ 
+header h1 {
+
+    font-size: 36px;
+
+    margin-bottom: 8px;
+
+}
+ 
+nav {
+
+    background-color: #101b50;
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 25px;
+
+    padding: 18px;
+
+}
+ 
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
+ 
+nav a:hover {
+
+    color: #bd9aff;
+
+}
+ /* CABEÇALHO */
+.cabecalho {
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+}
+
+.cabecalho img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.banner {
+
+    background: linear-gradient(120deg, #35106c, #101b50);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 55px 20px;
+
+}
+ 
+.banner h2 {
+
+    font-size: 36px;
+
+    margin-bottom: 12px;
+
+}
+ 
+.banner p {
+
+    font-size: 18px;
+
+}
+ 
+.container {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 40px 20px;
+
+}
+ 
+.titulo {
+
+    text-align: center;
+
+    color: #35106c;
+
+    font-size: 30px;
+
+    margin-bottom: 35px;
+
+}
+ 
+.produtos {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+}
+ 
+.card {
+
+    background-color: white;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    padding-bottom: 25px;
+
+    box-shadow: 0 5px 15px #25134420;
+
+    transition: 0.3s;
+
+}
+ 
+.card:hover {
+
+    transform: translateY(-7px);
+
+}
+ 
+.card img {
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+}
+ 
+.card h3 {
+
+    color: #35106c;
+
+    margin: 18px 10px 10px;
+
+    font-size: 21px;
+
+}
+ 
+.card p {
+
+    color: #777;
+
+    margin: 0 10px 15px;
+
+}
+ 
+.card strong {
+
+    display: block;
+
+    color: #17265d;
+
+    font-size: 20px;
+
+    margin-bottom: 20px;
+
+}
+ 
+.card a {
+
+    display: inline-block;
+
+    background-color: #35106c;
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+}
+ 
+.card a:hover {
+
+    background-color: #101b50;
+
+}
+ 
+footer {
+
+    background-color: #101b50;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 22px;
+
+}
+ 
+/* IMAGEM FINAL */
+.rodape {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    height:80%;
+}
+
+.rodape img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 850px) {
+
+    .produtos {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+ 
+@media (max-width: 550px) {
+
+    .produtos {
+
+        grid-template-columns: 1fr;
+
+    }
+ 
+    nav {
+
+        gap: 15px;
+
+    }
+
+}
+
+ 
